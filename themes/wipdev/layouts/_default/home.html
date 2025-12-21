@@ -3,13 +3,8 @@
 <h1>Overthinking Development</h1>
 
 <p>This is my personal blog where I... <i>do what the title says</i>.</p>
-<p>
-    My interests are in web development, functional programming, statistics,
-    data visualization, and (most recently) cloud computing.
-</p>
 
-<h2>Latest Content</h2>
-<div class="home-post-container">
+<!--<div class="home-post-container">
     {{ range first 2 .Site.RegularPages }}
     <div class="home-post">
         <a href="{{ .Permalink }}">
@@ -20,6 +15,15 @@
         </a>
     </div>
     {{ end }}
-</div>
+</div>-->
+
+<h3>Latest Articles:</h3>
+<ul style="margin-bottom: 5rem">
+    {{ range first 5 .Site.RegularPages }}
+    <li style="margin-bottom: 0.4rem">
+        <a href="{{ .Permalink }}"><b>{{ .Title }}</b></a>
+    </li>
+    {{ end }}
+</ul>
 
 {{ .Content }} {{ end }}

@@ -1,12 +1,10 @@
 +++
 title = 'Home'
 date = 2023-01-01T08:00:00-07:00
-draft = false
 +++
 
-## About Me
-
-I'm Waseem! I write code at <https://github.com/waseem-medhat>
+<!--
+I'm Waseem!
 
 My education background was in pharmacy, but I always found myself more into
 math and computers than the typical pharmaceutical sciences. I discovered that
@@ -21,5 +19,6 @@ applied in data science and visualization fields. From there I've been ever
 expanding my web development repertoire on both the front-end and the back-end
 sides as well as DevOps.
 
-The web ended up being a tool to empower my statistics career as well as a side
-career of its own, and I'm looking forward to growing as a web developer!
+The web ended up being a tool to empower my statistics career, then a side
+job as a freelancer, and eventually a full-time career!
+-->
