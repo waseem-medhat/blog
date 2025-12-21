@@ -17,4 +17,3 @@ theme = 'wipdev'
   section = ['html', 'rss']
   taxonomy = ['html', 'rss']
   term = ['html', 'rss']
-
