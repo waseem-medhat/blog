@@ -5,7 +5,6 @@ draft = false
 Categories = ["Tutorials"]
 +++
 
-![cover](https://i.imgur.com/OBZtHgb.png)
 
 Open-source software (OSS) is fascinating, right? People from different places all over the world can work on a certain code repository and improve it piece by piece to make great things happen. The Linux kernel (that powers servers, Android phones, and some desktop computers) is an open-source project. Most of what runs the web on frontends and backends are open-source libraries written in JavaScript, Python, and other languages.
 

@@ -7,7 +7,6 @@ series = ['100 Days of Code']
 tags = ['Learning', 'Clojure', 'Functional Programming']
 +++
 
-![cover](https://i.imgur.com/kAI8efp.png)
 
 ## First Month Reflection
 

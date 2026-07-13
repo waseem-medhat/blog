@@ -7,7 +7,6 @@ series = ['100 Days of Code']
 tags = ['Learning', 'Clojure', 'Functional Programming', 'JavaScript', 'TypeScript']
 +++
 
-![cover](https://i.imgur.com/R4ABkO8.png)
 
 ## Summary
 

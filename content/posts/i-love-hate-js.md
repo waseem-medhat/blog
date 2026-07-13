@@ -6,7 +6,6 @@ categories = ['Blog']
 series = ['Overthinking Development']
 +++
 
-![cover](https://cdn.hashnode.com/res/hashnode/image/upload/v1690546152695/cfb3a1f2-c1eb-472b-b246-ee7d89dc5d24.avif?w=1600&h=840&fit=crop&crop=entropy&auto=compress,format&format=webp)
 
 Today's overthinking rant is about none other than JavaScript: *THE* programming language of all modern browsers, plus some servers as well thanks to runtimes like Node. The one that pushed the web so hard and so far it's practically everywhere now.
 

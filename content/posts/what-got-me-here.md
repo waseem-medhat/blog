@@ -5,7 +5,6 @@ draft = false
 categories = ['Blog']
 +++
 
-![cover](https://cdn.hashnode.com/res/hashnode/image/upload/v1689959130745/6590f4f1-0d0f-4699-824a-086055344b7a.png?w=1600&h=840&fit=crop&crop=entropy&auto=compress,format&format=webp)
 I guess the first blog article should be a good place to reflect on past steps in my development journey, especially the web, from the start and up to my wanting to start a blog.
 
 Without further ado, let's go!

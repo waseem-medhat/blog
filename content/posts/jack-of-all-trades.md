@@ -6,7 +6,6 @@ categories = ['Blog']
 series = ['Overthinking Development']
 +++
 
-![cover](https://i.imgur.com/PyY5F7f.png)
 
 I have been learning programming for almost 6 years now. Instead of writing a bullet list of every technology I learned in that time, I opened [GIMP](https://www.gimp.org/), threw in any technology logo that I could think of until the image was filled, and used it as the cover you're seeing right now. If I spent enough time with it to learn its fundamentals, it is (most likely) shown above.
 

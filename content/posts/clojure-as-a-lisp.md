@@ -6,7 +6,6 @@ categories = ['Blog']
 series = ['Clojure vs JavaScript']
 +++
 
-![cover](https://cdn.hashnode.com/res/hashnode/image/upload/v1690643086067/a3fad9b4-6b54-4cff-be80-56cb05076e14.png?w=1600&h=840&fit=crop&crop=entropy&auto=compress,format&format=webp)
 
 This is the first of hopefully many articles where I write down what I learn about Clojure but in a form where I compare it JavaScript. I like learning that way, and blog articles will help me better digest what I learn and also share it with the world.
 
