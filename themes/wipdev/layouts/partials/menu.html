@@ -12,51 +12,46 @@ Renders a menu for the given menu ID.
 
 {{- with index site.Menus $menuID }}
 <aside>
-  <pre id="logo">Overthinking<br>Development</pre>
-  <nav>
-    <ul>
-      {{- partial "inline/menu/walk.html" (dict "page" $page "menuEntries" .) }}
-    </ul>
-  </nav>
-  <div class="links">
-  <a href="https://github.com/waseem-medhat" target="_blank">
-    <img src="/github-mark.png" alt="GitHub">
-  </a>
-  <a href="https://www.linkedin.com/in/waseem-medhat/" target="_blank">
-    <img src="/In-Blue-96.png" alt="LinkedIn">
-  </a>
-  <a href="https://waseem-medhat.bsky.social" target="_blank">
-    <img src="/bsky-logo.png" alt="Bluesky">
-  </a>
-  <a href="/index.xml">
-    <img src="/rss.png" alt="RSS Feed">
-  </a>
-  </div>
+    <pre id="logo">Overthinking<br>Development</pre>
+    <nav>
+        <ul>
+            {{- partial "inline/menu/walk.html" (dict "page" $page "menuEntries" .) }}
+        </ul>
+    </nav>
+    <div class="links">
+        <a href="https://github.com/waseem-medhat" target="_blank">
+            <img src="/GitHub_Invertocat_White.png" alt="GitHub">
+        </a>
+        <a href="https://www.linkedin.com/in/waseem-medhat/" target="_blank">
+            <img src="/In-Blue-96.png" alt="LinkedIn">
+        </a>
+        <a href="https://waseem-medhat.bsky.social" target="_blank">
+            <img src="/bsky-logo.png" alt="Bluesky">
+        </a>
+        <a href="/index.xml">
+            <img src="/rss.png" alt="RSS Feed">
+        </a>
+    </div>
 </aside>
 {{- end }}
 
 {{- define "partials/inline/menu/walk.html" }}
-  {{- $page := .page }}
-  {{- range .menuEntries }}
-    {{- $attrs := dict "href" .URL }}
-    {{- if $page.IsMenuCurrent .Menu . }}
-      {{- $attrs = merge $attrs (dict "class" "active" "aria-current" "page") }}
-    {{- else if $page.HasMenuCurrent .Menu .}}
-      {{- $attrs = merge $attrs (dict "class" "ancestor" "aria-current" "true") }}
+{{- $page := .page }}
+{{- range .menuEntries }}
+{{- $attrs := dict "href" .URL }}
+{{- if $page.IsMenuCurrent .Menu . }}
+{{- $attrs = merge $attrs (dict "class" "active" "aria-current" "page") }}
+{{- else if $page.HasMenuCurrent .Menu .}}
+{{- $attrs = merge $attrs (dict "class" "ancestor" "aria-current" "true") }}
+{{- end }}
+<li>
+    <a {{- range $k, $v :=$attrs }} {{- with $v }} {{- printf " %s=%q" $k $v | safeHTMLAttr }} {{- end }} {{- end -}}>{{
+        or (T .Identifier) .Name | safeHTML }}</a>
+    {{- with .Children }}
+    <ul>
+        {{- partial "inline/menu/walk.html" (dict "page" $page "menuEntries" .) }}
+    </ul>
     {{- end }}
-    <li>
-      <a
-        {{- range $k, $v := $attrs }}
-          {{- with $v }}
-            {{- printf " %s=%q" $k $v | safeHTMLAttr }}
-          {{- end }}
-        {{- end -}}
-      >{{ or (T .Identifier) .Name | safeHTML }}</a>
-      {{- with .Children }}
-        <ul>
-          {{- partial "inline/menu/walk.html" (dict "page" $page "menuEntries" .) }}
-        </ul>
-      {{- end }}
-    </li>
-  {{- end }}
+</li>
+{{- end }}
 {{- end }}

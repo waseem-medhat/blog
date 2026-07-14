@@ -1,8 +1,10 @@
 @import url("https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;600;700&display=swap");
 
 :root {
-    --color-fg: #223;
-    --color-bg: #eee;
+    --color-fg: #eee;
+    --color-bg: #181818;
+    --color-anchor: #8eb2eb;
+    --color-blockquote: #a8a8a8;
 }
 
 * {
@@ -19,6 +21,7 @@ body {
 }
 
 aside {
+    background: var(--color-bg);
     position: fixed;
     right: 150px;
     top: 100px;
@@ -58,7 +61,7 @@ aside .links img {
 
 #logo {
     margin-bottom: 10px;
-    color: black;
+    color: var(--color-fg);
     padding: 0;
     font-size: 1.2rem;
     line-height: 1.5rem;
@@ -147,7 +150,7 @@ ul ul {
 
 a {
     text-decoration: none;
-    color: #2121b5;
+    color: var(--color-anchor);
 }
 
 a:hover {
@@ -160,13 +163,13 @@ hr {
 }
 
 blockquote {
-    border-left: 5px solid #ddd;
-    padding-left: 1.5rem;
+    border-left: 3px solid var(--color-blockquote);
+    padding-left: 1.2rem;
     font-style: italic;
 }
 
 blockquote * {
-    color: #333;
+    color: var(--color-blockquote);
 }
 
 .listing-title {
@@ -230,7 +233,7 @@ table {
 
 @media (max-width: 1000px) {
     body {
-        padding: 125px 25px;
+        padding: 0 25px;
     }
 
     main {
@@ -239,16 +242,16 @@ table {
     }
 
     aside {
-        height: 100px;
+        position: static;
+        height: 140px;
         width: 100%;
-        padding: 0 10px;
+        padding: 10px 0;
         left: 0;
         top: 0;
     }
 
     #logo {
         text-align: left;
-        padding-left: 15px;
         padding-right: 15px;
         padding-top: 15px;
     }
@@ -259,7 +262,6 @@ table {
     }
 
     aside ul {
-        background: white;
         font-size: 1.2rem;
         display: flex;
         flex-wrap: wrap;
@@ -271,8 +273,8 @@ table {
 
     aside .links {
         position: absolute;
-        top: 15px;
-        right: 15px;
+        top: 30px;
+        right: 25px;
     }
 
     aside .links img {
