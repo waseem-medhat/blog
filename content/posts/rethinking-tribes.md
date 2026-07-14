@@ -1,29 +1,28 @@
 +++
 title = 'Rethinking Tribes'
 date = 2025-09-06T01:48:35+03:00
-draft = true
+categories = ['Blog']
 +++
 
 One of my favorite articles about programming is [3 Tribes of
-Programming](https://josephg.com/blog/3-tribes/). The idea intrigued me and made
-me [contemplate about it in my own
-writing](/posts/article-3-tribes-of-programming/). Back then, as I wrote in my
-own article, my thinking mostly fit into the "poet" tribe but gradually started
-to see the value of the "maker" mindset. But I never had any interest for the
-"hacker" kind of programming: working closer to the hardware, optimizing code
-for memory or CPU efficiency, etc. I am also not that much of a maker: I do
-sympathize that code is meant to be shipped, but I'm not exactly good at making
-full-fledged products.
+Programming](https://josephg.com/blog/3-tribes/). The idea intrigued me and I
+[contemplated it in my own writing](/posts/article-3-tribes-of-programming/).
+Back then, as I wrote in my own article, my thinking mostly fit into the "poet"
+tribe but gradually started to see the value of the "maker" mindset. But I
+never had any interest for the "hacker" kind of programming: working closer to
+the hardware, optimizing code for memory or CPU efficiency, etc. I am also not
+that much of a maker: I do sympathize that code is meant to be shipped, but I'm
+not exactly good at making full-fledged products.
 
-Apart from my own thinking and skill set, I've followed a lot of discourse and
-participated in some myself. So many different, contradicting opinions around
-languages, design, readability, quality, performance, product value, etc., which
-I'd argue are less helpful than they could be.
+Apart from my own experience, I've followed a lot of discourse and participated
+in some myself. So many different, contradicting opinions around languages,
+design, readability, quality, performance, product value, etc., which I'd argue
+are less helpful than they could be.
 
-All this ha left me thinking about some things, which I try here to put into
+All this has left me thinking about some things, which I try here to put into
 words and make sense of.
 
-## Each Tribe Is Flawed
+## Every Tribe Is Flawed
 
 Because I had varying amounts of contact with each tribe, I now see the value in
 each one, and I also see that each value translates almost directly to flaws in
@@ -69,8 +68,6 @@ this is exacerbated by the current state of social media where the louder, more
 inflammatory takes get more engagement, which led us to this vicious cycle that
 led me to seriously consider abandoning most tech discourse and content.
 
-OK. But what to do about it?
-
 ## Why Settle for One?
 
 I can't say this as a blanket statement that everyone should follow. Otherwise,
@@ -81,5 +78,19 @@ beneficial for my current job where I get to wear many hats. There is also a
 chance that this is just how my brain works, and whenever I try to specialize,
 it fights me to try other things.
 
-So, yes, I think I'd be doing myself a disservice to limit thinking to one tribe
-— or even two.
+To bridge the gap between myself and the hacker tribe, I've been learning Rust.
+I won't turn this into a Rust impressions article, but I found it to be great
+for that purpose. It's a systems programming language with some familiar
+functional patterns and types but also has a lot of education baked into the
+toolchain, whether it's the borrow checker or Clippy lints or the
+documentation.
+
+It's a great experience getting into a kind of iterative loop that is new (to
+me) which is looking for performance bottlenecks and trying to optimize them,
+or trying to do as little copying as possible without violating Rust's
+ownership rules. More interestingly, I feel like a beginner once again because
+I've gained a level of comfort working at a certain level of abstraction, and
+now I'm going down to a level where I haven't built any serious project before.
+
+So, yes, I think I'd be doing myself a disservice to limit my thinking to one
+tribe... or even two!
