@@ -20,6 +20,10 @@ body {
     padding: 100px 150px;
 }
 
+body img {
+    background: rgba(120, 120, 120, .7);
+}
+
 aside {
     background: var(--color-bg);
     position: fixed;
@@ -45,6 +49,7 @@ aside .links {
 }
 
 aside .links img {
+    background: none;
     margin-top: 5px;
     height: 30px;
     width: auto;
