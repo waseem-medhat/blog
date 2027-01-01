@@ -17,7 +17,7 @@ body {
     font-family: "Nunito Sans", sans-serif;
     color: var(--color-fg);
     background: var(--color-bg);
-    padding: 100px 150px;
+    padding: 100px 175px;
 }
 
 body img {
@@ -51,7 +51,7 @@ aside .links {
 aside .links img {
     background: none;
     margin-top: 5px;
-    height: 30px;
+    height: 20px;
     width: auto;
     border-radius: 0;
 }
@@ -73,7 +73,7 @@ aside .links img {
 }
 
 main {
-    width: min(1000px, calc(100vw - 500px));
+    width: min(1000px, calc(100vw - 600px));
 }
 
 img {
@@ -238,7 +238,7 @@ table {
 
 @media (max-width: 1000px) {
     body {
-        padding: 0 25px;
+        padding: 0 35px;
     }
 
     main {

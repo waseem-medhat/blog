@@ -1,6 +1,5 @@
-baseURL = 'https://overthinking-development.blog/'
-languageCode = 'en-us'
-title = 'Overthinking Development'
+baseURL = 'https://patchworkideas.fyi/'
+title = 'Patchwork Ideas'
 theme = 'wipdev'
 
 [taxonomies]

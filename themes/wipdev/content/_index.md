@@ -1,24 +1,9 @@
 +++
 title = 'Home'
-date = 2023-01-01T08:00:00-07:00
+date = 2026-12-28
 +++
 
-<!--
-I'm Waseem!
+I'm Waseem. I had an almost decade-long career where I hopped between pharmacy, academia, clinical research, and eventually software engineering. My hobbies (apart from coding side projects) include video games and some dabbling in music where I used to do some music production and now play the bass.
 
-My education background was in pharmacy, but I always found myself more into
-math and computers than the typical pharmaceutical sciences. I discovered that
-I could combine by background and interests by starting a career in
-biostatistics. So, I pursued that career and, after a period of self-learning,
-managed to get a job. I have been working as a biostatistician and statistical
-programmer for 5 years with R as my main tool.
+I recently took some interest in developing somewhat deeper reading and writing skills, which is the purpose of this blog as of the beginning of 2027. Previous articles are also published here and were mostly tech-focused, but I'll be trying to write about and blend ideas from broader interests, hence the name "Patchwork Ideas."
 
-Over time, I learned other data science tools like Python, SAS, SQL, and
-Tableau, and after a while, I started learning about the web technologies
-applied in data science and visualization fields. From there I've been ever
-expanding my web development repertoire on both the front-end and the back-end
-sides as well as DevOps.
-
-The web ended up being a tool to empower my statistics career, then a side
-job as a freelancer, and eventually a full-time career!
--->

@@ -1,24 +1,9 @@
 {{ define "main" }}
 
-<h1>Overthinking Development</h1>
-
-<p>This is my personal blog where I... <i>do what the title says</i>.</p>
-
-<!--<div class="home-post-container">
-    {{ range first 2 .Site.RegularPages }}
-    <div class="home-post">
-        <a href="{{ .Permalink }}">
-            <h4>{{ .Title }}</h4>
-            {{ with index .Params.images 0 }}
-            <img src="{{ . }}" alt="post-cover" />
-            {{ end }}
-        </a>
-    </div>
-    {{ end }}
-</div>-->
+<h1>Patchwork Ideas</h1>
 
 <h3>Latest Articles:</h3>
-<ul style="margin-bottom: 5rem">
+<ul style="margin-bottom: 3rem">
     {{ range first 5 .Site.RegularPages }}
     <li style="margin-bottom: 0.4rem">
         <a href="{{ .Permalink }}"><b>{{ .Title }}</b></a>
