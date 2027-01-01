@@ -21,7 +21,7 @@ body {
 }
 
 body img {
-    background: rgba(120, 120, 120, .7);
+    background: rgba(120, 120, 120, 0.7);
 }
 
 aside {
@@ -151,6 +151,14 @@ ul ul {
     margin-bottom: 0;
     margin-left: 2em;
     list-style-type: "-  ";
+}
+
+.footnotes ol li {
+    font-size: 0.9rem;
+}
+.footnotes ol li p {
+    font-size: 1rem;
+    margin-bottom: 0.2rem;
 }
 
 a {
